@@ -1,0 +1,9 @@
+*MOS transistor I-V characteristics
+Vgs 1 0 DC 0
+Vds 2 0 DC 0
+M1 2 1 0 0 NMOS W=1u L=0.18u
+.TEMP = 27
+.include "tsmc018.sp"
+.DC Vds 0 1.8 0.05 Vgs 0 1.8 0.3
+.PROBE ID(M1)
+.END

@@ -1,0 +1,10 @@
+*MOS transistor I-V characteristics
+
+Vgs 1 0 DC 0
+Vds 2 0 DC 0
+M1 2 1 0 0 PMOS W = 1u L = 0.35u
+.TEMP = 70
+.include "tsmc035.sp"
+.DC Vds 0 -3.3 0.05 Vgs 0 -3.3 0.3
+.PROBE ID(M1)
+.END
